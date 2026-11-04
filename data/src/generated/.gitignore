@@ -1,2 +1,10 @@
+# Upstream ignores this directory and regenerates it from node_modules at build
+# time. Elide consumes the crate as a git dependency, so the artifacts are
+# committed instead -- un-ignore every kind the generator emits so a
+# regeneration can't silently drop a newly added one.
 **/*
 !.gitignore
+!*.rs
+!*.bin
+!*.bin.deflate
+!info.txt

@@ -1,0 +1,1 @@
+# [doc = r" Firefox ESR version targeted by the `firefox esr` query."] pub const FIREFOX_ESR_VERSION : & str = "153" ;
